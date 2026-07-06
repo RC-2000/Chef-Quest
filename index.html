@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chef Quest — Learn Cooking Like an RPG</title>
+<meta name="description" content="Chef Quest is a cooking RPG. Progress by cooking real meals in your own kitchen." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <header class="topbar">
+    <a class="brand" href="#/dashboard" onclick="App.goTo('dashboard')" style="cursor:pointer;">
+      <div class="brand-mark">🍳</div>
+      <div>
+        <div class="brand-title">Chef Quest</div>
+        <div class="brand-sub">Cook to Level Up</div>
+      </div>
+    </a>
+    <div class="topbar-stats">
+      <div class="streak-chip">🔥 <span id="topbar-streak">0</span></div>
+      <div class="level-chip">
+        <div class="avatar-mini" id="topbar-avatar">👩‍🍳</div>
+        <span>LV <span class="lv-num" id="topbar-level">1</span></span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="rail">
+    <button class="rail-btn" data-view="dashboard" onclick="App.goTo('dashboard')">🏠<span class="rail-label">Home</span></button>
+    <button class="rail-btn" data-view="quests" onclick="App.goTo('quests')">📜<span class="rail-label">Quests</span></button>
+    <button class="rail-btn" data-view="skills" onclick="App.goTo('skills')">🗺️<span class="rail-label">Skills</span></button>
+    <button class="rail-btn" data-view="journal" onclick="App.goTo('journal')">📓<span class="rail-label">Journal</span></button>
+    <button class="rail-btn" data-view="achievements" onclick="App.goTo('achievements')">🏆<span class="rail-label">Awards</span></button>
+    <button class="rail-btn" data-view="profile" onclick="App.goTo('profile')">👤<span class="rail-label">Profile</span></button>
+  </nav>
+
+  <main class="board">
+    <div id="app-content"></div>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="rail-btn" data-view="dashboard" onclick="App.goTo('dashboard')">🏠<span class="rail-label">Home</span></button>
+    <button class="rail-btn" data-view="quests" onclick="App.goTo('quests')">📜<span class="rail-label">Quests</span></button>
+    <button class="rail-btn" data-view="skills" onclick="App.goTo('skills')">🗺️<span class="rail-label">Skills</span></button>
+    <button class="rail-btn" data-view="journal" onclick="App.goTo('journal')">📓<span class="rail-label">Journal</span></button>
+    <button class="rail-btn" data-view="achievements" onclick="App.goTo('achievements')">🏆<span class="rail-label">Awards</span></button>
+    <button class="rail-btn" data-view="profile" onclick="App.goTo('profile')">👤<span class="rail-label">Profile</span></button>
+  </nav>
+
+</div>
+
+<div class="toast-layer" id="toast-layer"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
